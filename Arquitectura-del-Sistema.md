@@ -1,0 +1,1 @@
+[Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones.pptx.pdf](https://github.com/aoviedomuniandes/cloudConversionTool/files/9857181/Proyecto.1.entrega.1.-.Arquitectura.conclusiones.y.consideraciones.pptx.pdf)
