@@ -1,1 +1,2 @@
-[Plan de Pruebas.pdf](https://github.com/aoviedomuniandes/cloudConversionTool/files/9857172/Plan.de.Pruebas.pdf)
+
+[Plan de Pruebas (1).pdf](https://github.com/aoviedomuniandes/cloudConversionTool/files/9857207/Plan.de.Pruebas.1.pdf)
