@@ -4,6 +4,6 @@
 [Explicación de arquitectura en la nube, pruebas de capacidad y estrés](https://drive.google.com/file/d/1VJVpuyVRi1yjyFKHGH2CvXggy6eeNHV9/view?usp=sharing)
 
 ## Video de sustentación entrega 3 semana 5.
-[Explicación de arquitectura en la nube, pruebas de capacidad y estrés](https://drive.google.com/file/d/1vrmreLnsvx-GhJT-vhdQvT4yrcekpLTA/view?usp=sharing)
+[Explicación de arquitectura en la nube, Load Balancing, Monitoring,  pruebas de capacidad y estrés](https://drive.google.com/file/d/1vrmreLnsvx-GhJT-vhdQvT4yrcekpLTA/view?usp=sharing)
 
 
