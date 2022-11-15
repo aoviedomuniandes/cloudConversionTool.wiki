@@ -3,3 +3,4 @@
 
 [Plan de Pruebas - GCP.pdf](https://github.com/aoviedomuniandes/cloudConversionTool/files/9906984/Plan.de.Pruebas.-.GCP.pdf)
 
+[Plan de Pruebas - GCP - AutoScaling.pdf](https://github.com/aoviedomuniandes/cloudConversionTool/files/10009668/Plan.de.Pruebas.-.GCP.-.AutoScaling.pdf)
