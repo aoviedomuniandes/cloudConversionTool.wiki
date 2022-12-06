@@ -10,6 +10,5 @@
 [Explicación de arquitectura en la nube, Load Balancing, Monitoring,  pruebas de capacidad y estrés](https://drive.google.com/file/d/1rMceWD79gqZ4dQ4iKi8cB7iiVu1Cc1QU/view?usp=sharing)
 
 ## Video de sustentación entrega 5 semana 8.
-[Explicación de arquitectura en la nube, Google App Engine, Monitoring,  pruebas de capacidad y estrés]
-(https://drive.google.com/file/d/1sl5oGdimif7lyYl_zEfep5I4DuIafufZ/view?usp=sharing)
+[Explicación de arquitectura en la nube, Google App Engine, Monitoring,  pruebas de capacidad y estrés](https://drive.google.com/file/d/1sl5oGdimif7lyYl_zEfep5I4DuIafufZ/view?usp=sharing)
 
